@@ -1,11 +1,22 @@
-This Data Science Fundamentals wiki serves as a critical resource for anyone looking to understand the core principles of Data Science and excel in data scientist interviews.
+# Overview
 
-It provides essential knowledge regarding the field of Data Science. To effectively engage with this content, a foundational understanding of basic probability, linear algebra, and calculus is necessary.
+This Data Science Fundamentals wiki serves as a resource for anyone looking to understand the core principles of Data Science and prepare for data science interviews.
 
-These mathematical and statistical prerequisites underpin the core concepts, techniques, and algorithms utilized in data science.
+It provides essential knowledge across key areas of the field. To effectively engage with this content, a foundational understanding of basic probability, linear algebra, and calculus is recommended.
 
-- Probability is fundamental for quantifying uncertainty, making predictions, and understanding data distributions, enabling tasks like hypothesis testing and Bayesian inference.
-- Linear Algebra is crucial for data representation (vectors and matrices), performing operations like matrix multiplication used in neural networks, dimensionality reduction techniques like PCA, and algorithms like linear regression and support vector machines.
-- Calculus, particularly differentiation and optimization, is essential for understanding how machine learning models learn and improve, especially through techniques like gradient descent and backpropagation.
+This wiki offers insights into these fundamental building blocks and provides a structured foundation for developing a deeper understanding of Data Science.
 
-This wiki offers insights into these fundamental building blocks, preparing readers to confidently tackle data science challenges and succeed in interview scenarios.
+## Topics
+
+* Statistical Inference
+
+  * Theoretical Statistics
+  * Testing Statistical Hypotheses
+* Regression Analysis
+* Bayesian Statistics
+* Time Series Analysis
+* Multivariate Data Analysis
+* Convex Optimization
+* Computational Statistics
+* Data Mining and Statistical Learning
+* Causal Inference
