@@ -9,14 +9,12 @@ This wiki offers insights into these fundamental building blocks and provides a 
 ## Topics
 
 * Statistical Inference
-
-  * Theoretical Statistics
-  * Testing Statistical Hypotheses
+  - Theoretical Statistics
+  - Testing Statistical Hypotheses
 * Regression Analysis
 * Bayesian Statistics
 * Time Series Analysis
 * Multivariate Data Analysis
-* Convex Optimization
 * Computational Statistics
 * Data Mining and Statistical Learning
 * Causal Inference
