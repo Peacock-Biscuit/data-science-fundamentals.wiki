@@ -1,20 +1,36 @@
-# Overview
+# Data Science Fundamentals
 
-This Data Science Fundamentals wiki serves as a resource for anyone looking to understand the core principles of Data Science and prepare for data science interviews.
+A wiki covering the core principles of data science, written both as a learning resource and as a guide for data science interview prep.
 
-It provides essential knowledge across key areas of the field. To effectively engage with this content, a foundational understanding of basic probability, linear algebra, and calculus is recommended.
+## Prerequisites
 
-This wiki offers insights into these fundamental building blocks and provides a structured foundation for developing a deeper understanding of Data Science.
+- **Probability**: random variables, distributions, expectation
+- **Linear algebra**: vectors, matrices, eigendecomposition
+- **Calculus**: derivatives, integrals, basic optimization
 
 ## Topics
 
-* Statistical Inference
-  - Theoretical Statistics
-  - Testing Statistical Hypotheses
-* Regression Analysis
-* Bayesian Statistics
-* Time Series Analysis
-* Multivariate Data Analysis
-* Computational Statistics
-* Data Mining and Statistical Learning
-* Causal Inference
+### Core
+- [Statistical Inference](./Statistical-Inference/)
+- [Regression Analysis](./Regression-Analysis/)
+- [Bayesian Statistics](./Bayesian-Statistics/)
+- [Information Visualization](./Information-Visualization/)
+
+### Advanced / Role-specific
+- [Time Series Analysis](./Time-Series-Analysis/)
+- [Multivariate Statistics](./Multivariate-Statistics/)
+- [Computational Statistics](./Computational-Statistics/)
+- [Data Mining and Statistical Learning](./Data-Mining-and-Statistical-Learning/)
+
+### Planned
+- Causal Inference (Interview, Theory)
+- Sampling and Data Quality
+- Product Sense and Metrics
+- Data Ethics
+
+### A note on Causal Inference
+
+In industry, causal inference mostly means running experiments and interpreting their results correctly. Doing that well takes a lot of practical know-how to avoid common pitfalls. This section has two parts:
+
+- **Interview** covers applied, real-world experimentation, which is what interviews usually test.
+- **Theory** covers the formal foundations, so the practical guidance stays rigorous.
