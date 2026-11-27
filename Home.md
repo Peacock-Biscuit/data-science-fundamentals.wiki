@@ -2,18 +2,23 @@
 
 A wiki covering the core principles of data science, written both as a learning resource and as a guide for data science interview prep.
 
+This wiki focuses on explanation and inference. It does not cover database systems (data manipulation and SQL) or machine learning (prediction-focused modeling). Both matter to data scientists, but I categorize them under computer science. Although Statistical Learning overlaps with Machine Learning, it leans toward model interpretation rather than prediction accuracy alone.
+
 ## Prerequisites
 
-- **Probability**: random variables, distributions, expectation
-- **Linear algebra**: vectors, matrices, eigendecomposition
-- **Calculus**: derivatives, integrals, basic optimization
+A foundational understanding of probability, linear algebra, and calculus.
 
 ## Topics
 
 ### Core
 - [Statistical Inference](./Statistical-Inference/)
+  - Theoretical Statistics
+  - Testing Statistical Hypotheses
 - [Regression Analysis](./Regression-Analysis/)
 - [Bayesian Statistics](./Bayesian-Statistics/)
+- Causal Inference *(coming soon)*
+  - Interview
+  - Theory
 - [Information Visualization](./Information-Visualization/)
 
 ### Advanced / Role-specific
@@ -23,14 +28,6 @@ A wiki covering the core principles of data science, written both as a learning 
 - [Data Mining and Statistical Learning](./Data-Mining-and-Statistical-Learning/)
 
 ### Planned
-- Causal Inference (Interview, Theory)
 - Sampling and Data Quality
 - Product Sense and Metrics
 - Data Ethics
-
-### A note on Causal Inference
-
-In industry, causal inference mostly means running experiments and interpreting their results correctly. Doing that well takes a lot of practical know-how to avoid common pitfalls. This section has two parts:
-
-- **Interview** covers applied, real-world experimentation, which is what interviews usually test.
-- **Theory** covers the formal foundations, so the practical guidance stays rigorous.
