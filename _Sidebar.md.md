@@ -15,10 +15,22 @@
 - [Computational Statistics](Computational-Statistics)
 - [Data Mining and Statistical Learning](Data-Mining-and-Statistical-Learning)
 
+**Pricing & Revenue Management**
+
+- Pricing Problem Taxonomy
+- Price Elasticity & Demand Models
+- Revenue Management Foundations
+- Demand Unconstraining
+- Booking Curves & Pickup Forecasting
+- Network RM & Bid Prices
+- Overbooking & No-Show Modeling
+- Dynamic Pricing & Online Learning
+- Other Pricing Regimes
+- Fairness, Law & Algorithmic Collusion
+
 **Planned**
 
 - Experimental Design
-- Pricing and Revenue Management
 - Discrete Choice Modeling
 - Survival Analysis
 - Sampling and Data Quality
