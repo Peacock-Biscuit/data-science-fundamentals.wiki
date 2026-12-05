@@ -42,11 +42,22 @@ A foundational understanding of probability, linear algebra, and calculus.
 * [Computational Statistics](Computational-Statistics)
 * [Data Mining and Statistical Learning](Data-Mining-and-Statistical-Learning)
 * Pricing and Revenue Management (planned)
+  * Pricing Problem Taxonomy
+  * Price Elasticity & Demand Models
+  * Willingness to Pay & Conjoint
   * Revenue Management Foundations
   * Network RM & Bid Prices
   * Overbooking & Capacity Control
-  * Price Elasticity & Demand Models
+  * Markdown & Clearance Optimization
+  * Promotions, Cannibalization & Halo
+  * Bundling & Product-Line Pricing
+  * Subscription & Usage-Based Pricing
+  * Marketplace & Surge Pricing
+  * Competitive Pricing & Game Theory
+  * Auctions & Mechanism Design
   * Dynamic Pricing & Online Learning
+  * Off-Policy Evaluation for Pricing
+  * Behavioral Pricing & Reference Effects
   * Fairness, Law & Algorithmic Collusion
 * Discrete Choice Modeling (planned)
   * Multinomial & Nested Logit
