@@ -41,28 +41,43 @@ A foundational understanding of probability, linear algebra, and calculus.
 * [Multivariate Statistics](Multivariate-Statistics)
 * [Computational Statistics](Computational-Statistics)
 * [Data Mining and Statistical Learning](Data-Mining-and-Statistical-Learning)
-* Pricing and Revenue Management (planned)
-  * Pricing Problem Taxonomy
-  * Price Elasticity & Demand Models
-  * Willingness to Pay & Conjoint
-  * Revenue Management Foundations
-  * Network RM & Bid Prices
-  * Overbooking & Capacity Control
-  * Markdown & Clearance Optimization
-  * Promotions, Cannibalization & Halo
-  * Bundling & Product-Line Pricing
-  * Subscription & Usage-Based Pricing
-  * Marketplace & Surge Pricing
-  * Competitive Pricing & Game Theory
-  * Auctions & Mechanism Design
-  * Dynamic Pricing & Online Learning
-  * Off-Policy Evaluation for Pricing
-  * Behavioral Pricing & Reference Effects
-  * Fairness, Law & Algorithmic Collusion
 * Discrete Choice Modeling (planned)
   * Multinomial & Nested Logit
   * Substitution & Assortment Effects
 * Survival Analysis (planned)
+
+**Pricing and Revenue Management** (planned)
+
+*Foundations*
+
+* Pricing Problem Taxonomy
+* Price Elasticity & Demand Models
+* Willingness to Pay & Conjoint
+* Behavioral Pricing & Reference Effects
+
+*Capacity-Constrained RM*
+
+* Revenue Management Foundations
+* Demand Unconstraining & Censored Demand
+* Booking Curves & Pickup Forecasting
+* Network RM & Bid Prices
+* Overbooking & No-Show Modeling
+* Length-of-Stay & Capacity Controls
+* Competitive Rate Shopping & Fare Response
+* Ancillary & Upsell Pricing
+
+*Other Pricing Regimes*
+
+* Markdown & Clearance Optimization
+* Promotions, Cannibalization & Halo
+* Bundling & Subscription Pricing
+* Marketplace & Surge Pricing
+* Auctions & Mechanism Design
+
+*Learning & Constraints*
+
+* Dynamic Pricing & Online Learning
+* Fairness, Law & Algorithmic Collusion
 
 **Planned**
 
