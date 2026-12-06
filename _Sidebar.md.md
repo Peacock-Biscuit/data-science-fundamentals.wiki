@@ -1,4 +1,6 @@
-## [Data Science Wiki](Home)
+### Data Science Wiki
+
+[Home](Home) · [Curriculum](Curriculum)
 
 **Core**
 
